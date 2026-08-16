@@ -1,5 +1,7 @@
 # ShopSmart — Purchase Intent Predictor
 
+Live demo:- https://shopsmart-predictor.streamlit.app/
+
 Predicts whether an e-commerce browsing session will end in a purchase,
 based on session behavior (pages viewed, time on page, bounce/exit
 rates, page value, traffic source, etc.). Built on the UCI Online
